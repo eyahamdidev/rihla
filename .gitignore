@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Local environment and logs
+VITE
+FRE
+*.log
+.env
+.env.*
+backend/__pycache__/
+backend/*.bak
+src/components/*.bak
+
+# Generated/derived content (rebuilt by tools/)
+tools/.books/
+tools/.ocr/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary
+screenshots/
+*.tmp
